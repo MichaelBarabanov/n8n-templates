@@ -2,7 +2,7 @@
 
 Free, single-purpose n8n + Claude automation templates. Tested on real workflows, not just exported and uploaded.
 
-No mega-bundles here — each template does one job well, has a short setup guide, and a paid full version with more features and support if you want it.
+No mega-bundles here each template does one job well, has a short setup guide, and a paid full version with more features and support if you want it.
 
 ## Templates
 
