@@ -1,4 +1,5 @@
 # n8n-templates
+<img width="2560" height="1440" alt="cover-inbox-triage" src="https://github.com/user-attachments/assets/784701ea-a17c-438c-b1c1-313cafc42bf5" />
 
 Free, single-purpose n8n + Claude automation templates. Tested on real workflows, not just exported and uploaded.
 
